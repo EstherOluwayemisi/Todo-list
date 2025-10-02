@@ -98,5 +98,5 @@ ul li::before{
 }
 
 ul li.checked::before{
-    background-image: url(Asset/images/icon-check.svg);
+    /* background-image: url(Asset/images/icon-check.svg); */
 }

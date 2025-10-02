@@ -4,15 +4,6 @@ let li = document.createElement('li');
 Todo= todoList.value;
 listContanier.appendChild(li);
 
-
-
-
-
-
-
-
-
-
 // function addTask(){
 //     if (todoList.value ===''){
 //         alert("You must write something")
@@ -23,3 +14,6 @@ listContanier.appendChild(li);
 //         listContanier.appendChild(li);
 //     }
 // }
+
+// const todoList = document.querySelector('.todo-list')
+// const input = document.querySelector('#Todo-list')
